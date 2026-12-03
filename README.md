@@ -106,11 +106,18 @@ A Python-based project for tracking and managing personal expenses.
 
 ---
 
-## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=bhuvanhero&theme=tokyonight&hide_border=true)
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=bhuvanhero&theme=tokyonight&hide_border=true&border_radius=15&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=70A5FD&dates=8B949E"
+    alt="Bhuvan's GitHub Streak"
+  />
+</p>
 
 ---
+
 
 
 ## 🔴 Red Contribution Heatmap
