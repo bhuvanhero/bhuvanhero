@@ -112,11 +112,15 @@ A Python-based project for tracking and managing personal expenses.
 
 ---
 
-## 📈 Contribution Activity
+## 🐍 GitHub Contribution Snake
 
-![Bhuvan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bhuvanhero&theme=tokyo-night&hide_border=true)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhuvanhero/bhuvanhero/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
 
----
+<p align="center">
+  <i>Watch my contributions get eaten by the snake! 🐍</i>
+</p>
 
 ## 🤝 Connect With Me
 
