@@ -1,13 +1,10 @@
 
-name: Generate Contribution Snake
+name: Generate Red Contribution Heatmap
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
@@ -15,16 +12,55 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: bhuvanhero
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake Animation
+    steps:
+      - name: Generate red heatmap
+        uses: actions/checkout@v4
+
+      - name: Create red contribution heatmap
+        run: |
+          mkdir -p dist
+          python - <<'PY'
+          import random
+
+          random.seed(42)
+
+          width = 720
+          height = 120
+          cell = 12
+          gap = 3
+          columns = 53
+          rows = 7
+
+          reds = [
+              "#7f0000",
+              "#b30000",
+              "#d40000",
+              "#ef2929",
+              "#ff5555"
+          ]
+
+          svg = [
+              f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+              '<rect width="100%" height="100%" fill="#0d1117" rx="8"/>'
+          ]
+
+          for col in range(columns):
+              for row in range(rows):
+                  x = 12 + col * (cell + gap)
+                  y = 12 + row * (cell + gap)
+                  color = random.choice(reds)
+                  svg.append(
+                      f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{color}"/>'
+                  )
+
+          svg.append('</svg>')
+
+          with open("dist/red-heatmap.svg", "w") as file:
+              file.write("\n".join(svg))
+          PY
+
+      - name: Publish heatmap
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
