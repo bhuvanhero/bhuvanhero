@@ -119,17 +119,17 @@ A Python-based project for tracking and managing personal expenses.
 ---
 
 
-## 🔥 Red Contribution Snake 🐍
 
-<h2 align="center">🔥 My Contribution Activity</h2>
+## 🐍 My Contribution Universe
 
 <p align="center">
   <img
-    src="assets/red-heatmap.svg"
+    src="https://raw.githubusercontent.com/bhuvanhero/bhuvanhero/output/github-contribution-grid-snake.svg"
+    alt="Contribution Snake"
     width="100%"
-    alt="Decorative Red Contribution Heatmap"
   />
 </p>
+
 
 ---
 
