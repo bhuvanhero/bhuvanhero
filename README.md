@@ -1,6 +1,10 @@
 # 👋 Hey, I'm Bhuvan!
 
-### 💻 Computer Science Engineering Student | Aspiring Software Developer
+<h3>💻 Computer Science Engineering Student | Aspiring Software Developer</h3>
+
+  <a href="https://github.com/bhuvanhero">
+    <img src="https://img.shields.io/badge/GitHub-bhuvanhero-181717?style=for-the-badge&logo=github" />
+  </a>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+and+Learning+Every+Day)](https://git.io/typing-svg)
 
