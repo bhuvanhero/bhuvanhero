@@ -1,9 +1,8 @@
 
 <div align="center">
-  <img src="./assets/bhuvan.webp"
+
+  <img src="https://raw.githubusercontent.com/bhuvanhero/bhuvanhero/main/assets/bhuvan.webp"
        width="180"
-       height="180"
-       style="border-radius: 50%; object-fit: cover;"
        alt="Bhuvan's Profile Avatar" />
 
   <h1>👋 Hey, I'm Bhuvan!</h1>
@@ -13,18 +12,12 @@
   <a href="https://github.com/bhuvanhero">
     <img src="https://img.shields.io/badge/GitHub-bhuvanhero-181717?style=for-the-badge&logo=github" />
   </a>
+
 </div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+Every+Day" />
 </p>
-
----
-
-
-### 💻 Computer Science Engineering Student | Aspiring Software Developer
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+and+Learning+Every+Day)](https://git.io/typing-svg)
 
 ---
 
