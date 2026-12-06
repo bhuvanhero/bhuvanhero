@@ -8,17 +8,25 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+and+Learning+Every+Day)](https://git.io/typing-svg)
 
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science Engineering Student
-- 💻 Interested in Software Development and Web Technologies
-- 🌱 Currently improving my skills in Python, Java and Full Stack Development
-- 🏢 Completed a Frontend Developer internship at TruckHai Technologies
-- 🐍 Completed Python programming internship experience
-- 🔨 Building practical projects and exploring new technologies
-- 🎯 Goal: Become a skilled Software Engineer
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <img src="assets/binary-portrait.svg" alt="Bhuvan – binary code portrait" width="100%">
+    </td>
+    <td width="55%" valign="middle">
+      <h2>🚀 About Me</h2>
+      <ul>
+        <li>🎓 Computer Science Engineering Student</li>
+        <li>💻 Interested in Software Development and Web Technologies</li>
+        <li>🌱 Currently improving my skills in Python, Java and Full Stack Development</li>
+        <li>🏢 Completed a Frontend Developer internship at TruckHai Technologies</li>
+        <li>🐍 Completed Python programming internship experience</li>
+        <li>🔨 Building practical projects and exploring new technologies</li>
+        <li>🎯 Goal: Become a skilled Software Engineer</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 ## 🛠️ Tech Stack & Technologies
@@ -110,7 +118,6 @@ A Python-based project for tracking and managing personal expenses.
 
 ---
 
-
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
@@ -122,8 +129,6 @@ A Python-based project for tracking and managing personal expenses.
 
 ---
 
-
-
 ## 🐍 My Contribution Universe
 
 <p align="center">
@@ -134,10 +139,7 @@ A Python-based project for tracking and managing personal expenses.
   />
 </p>
 
-
 ---
-
-
 
 ## 🤝 Connect With Me
 
