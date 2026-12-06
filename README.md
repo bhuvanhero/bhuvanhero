@@ -20,7 +20,6 @@
        alt="Bhuvan's Profile Avatar" />
 </div>
 </div>
----
 
 ## 🚀 About Me
 
