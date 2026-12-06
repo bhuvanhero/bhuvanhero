@@ -16,7 +16,7 @@
 
 ---
 <div align="center">
-   <img src="assets/bhuvan.webp"
+   <img src="assets/Binary Code Portrait in a Neon Halo.png"
        width="180"
        alt="Bhuvan's Profile Avatar" />
 </div>
