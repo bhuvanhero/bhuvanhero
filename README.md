@@ -1,5 +1,4 @@
-<div>
-<div align="center">
+
   <h1>👋 Hey, I'm Bhuvan!</h1>
 
   <h3>💻 Computer Science Engineering Student | Aspiring Software Developer</h3>
@@ -8,18 +7,12 @@
     <img src="https://img.shields.io/badge/GitHub-bhuvanhero-181717?style=for-the-badge&logo=github" />
   </a>
 
-</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+Every+Day" />
   
 </p>
-<div align="center">
-   <img src="assets/Binary Code Portrait in a Neon Halo.png"
-       width="180"
-       alt="Bhuvan's Profile Avatar" />
-</div>
-</div>
+
 
 ## 🚀 About Me
 
