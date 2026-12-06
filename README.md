@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td width="45%" align="center" valign="middle">
-      <img src="assets/binary-portrait.svg" alt="Bhuvan – binary code portrait" width="100%">
+      <img src="assets/binary-portrait.gif" alt="Bhuvan – binary code portrait" width="100%">
     </td>
     <td width="55%" valign="middle">
       <h2>🚀 About Me</h2>
