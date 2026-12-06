@@ -1,7 +1,6 @@
-
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/bhuvanhero/bhuvanhero/main/assets/bhuvan.webp"
+  <img src="assets/bhuvan.webp"
        width="180"
        alt="Bhuvan's Profile Avatar" />
 
@@ -18,6 +17,8 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+Every+Day" />
 </p>
+
+---
 
 ---
 
