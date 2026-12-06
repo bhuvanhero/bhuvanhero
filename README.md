@@ -8,7 +8,7 @@
   </a>
 
 
-<p align="center">
+<p >
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+Every+Day" />
   
 </p>
