@@ -110,11 +110,18 @@ A Python-based project for tracking and managing personal expenses.
 
 ---
 
-## 📊 GitHub Statistics
 
-![Bhuvan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhuvanhero&show_icons=true&theme=tokyonight&hide_border=true)
+<h2 align="center">📊 GitHub Statistics</h2>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhuvanhero&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=bhuvanhero&show_icons=true&theme=chartreuse-dark&hide_border=true"
+    alt="GitHub Statistics" />
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhuvanhero&layout=compact&langs_count=8&theme=chartreuse-dark&hide_border=true"
+    alt="Most Used Languages" />
+</p>
+
 
 ---
 
