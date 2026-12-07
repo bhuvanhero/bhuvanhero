@@ -9,9 +9,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=600&lines=Frontend+Developer;Python+Developer+in+Progress;Learning+Java+%26+Full+Stack;Building+Projects+and+Learning+Every+Day)](https://git.io/typing-svg)
 
 
- <img src="assets/binary-portrait.gif"
-     alt="Bhuvan – binary code portrait"
-     width="55%">
+<div align="center">
+  <img src="assets/binary-portrait.gif"
+       alt="Bhuvan – binary code portrait"
+       width="55%">
+</div>
    
 ---
   <h2>🚀 About Me</h2>
